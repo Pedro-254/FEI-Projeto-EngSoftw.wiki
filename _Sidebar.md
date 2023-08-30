@@ -3,8 +3,8 @@ Reparatur
 
 ***
 
-* [Home](https://github.com/Pedro-254/FEI-Projeto-EngSotfw/wiki)
-* [Descrição](https://github.com/Pedro-254/FEI-Projeto-EngSotfw/wiki/Descri%C3%A7%C3%A3o)
-* [Atividades do Negócio](https://github.com/Pedro-254/FEI-Projeto-EngSotfw/wiki/Atividades-do-Neg%C3%B3cio)
-* [Processos Envolvidos](https://github.com/Pedro-254/FEI-Projeto-EngSotfw/wiki/Processos-Envolvidos)
-* [Fronteiras do Negócio](https://github.com/Pedro-254/FEI-Projeto-EngSotfw/wiki/Fronteiras-do-Neg%C3%B3cio)
+* [🏡Home](https://github.com/Pedro-254/FEI-Projeto-EngSotfw/wiki)
+* [✍🏻 Descrição](https://github.com/Pedro-254/FEI-Projeto-EngSotfw/wiki/Descri%C3%A7%C3%A3o)
+* [💪🏻 Atividades do Negócio](https://github.com/Pedro-254/FEI-Projeto-EngSotfw/wiki/Atividades-do-Neg%C3%B3cio)
+* [📦 Processos Envolvidos](https://github.com/Pedro-254/FEI-Projeto-EngSotfw/wiki/Processos-Envolvidos)
+* [🧱 Fronteiras do Negócio](https://github.com/Pedro-254/FEI-Projeto-EngSotfw/wiki/Fronteiras-do-Neg%C3%B3cio)
