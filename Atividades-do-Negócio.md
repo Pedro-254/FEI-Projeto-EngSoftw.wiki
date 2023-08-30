@@ -23,7 +23,7 @@
 - Recebe o pagamento
 - Avalia o cliente
 
-## App:
+## Reparatur:
 
 - Notifica ambas as partes durante o processo
 - Avalia o cadastro do cliente
