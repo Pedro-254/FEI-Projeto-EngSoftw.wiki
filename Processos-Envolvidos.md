@@ -20,7 +20,7 @@
 * O problema é análisado pelo profissional e o orçamento e tempo de serviço é retornado ao cliente.
 
 
-![](https://media.istockphoto.com/id/1394758946/pt/vetorial/no-image-raster-symbol-missing-available-icon-no-gallery-for-this-moment-placeholder.jpg?s=1024x1024&w=is&k=20&c=b38GmhiHm71BZu1p4T5adGL0w8DWnBS4hvZZXqo3OOs=)
+![](https://github.com/Pedro-254/FEI-Projeto-EngSotfw/blob/main/Imagens/Diagramas%20-%20BPMN/An%C3%A1lise%20do%20Problema.png)
 
 # Confirmação do serviço
 * O serviço é confirmado pelo cliente e profissional para que ele possa ser efetuado.
