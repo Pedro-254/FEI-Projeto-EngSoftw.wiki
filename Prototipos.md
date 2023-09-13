@@ -1,7 +1,7 @@
 # Tela inicial
 realiza login e cadastro                                                                                             
 
-![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Tela%20Inicial.png)
+![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/inicial.jpg)
 
 # Tela de cadastro
 realiza o cadastro do profissional ou usuário                                                                     
