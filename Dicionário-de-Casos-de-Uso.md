@@ -1,3 +1,10 @@
+# Atores
+- **Cliente**: Usuário que solicita serviços de reparos e melhorias em espaços domésticos ou pequenas empresas através da plataforma.
+- **Profissional**: Responsável por atender as solicitações dos clientes, incluindo a elaboração de orçamentos, esclarecimento de dúvidas e execução dos serviços solicitados, trazendo sua expertise para garantir a satisfação do cliente.
+- **Reparatur**: Uma plataforma que conecta clientes e profissionais, oferecendo suporte abrangente para ambas as partes.
+
+# Casos de uso
+
 **UC001. Cadastro de Usuários (Profissional e Cliente)**
 
 - **Descrição:** Neste processo, os atores se inscrevem na plataforma preenchendo um formulário com informações pessoais, de contato e profissionais, a fim de criar uma conta no sistema.
