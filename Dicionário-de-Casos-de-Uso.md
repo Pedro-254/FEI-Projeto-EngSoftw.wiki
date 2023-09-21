@@ -26,14 +26,14 @@
 
 - **Descrição:** Após a conclusão do serviço, o cliente tem a oportunidade de avaliar o profissional com base na qualidade do serviço prestado. Eles podem fornecer uma classificação e deixar comentários para ajudar outros clientes a tomar decisões informadas.
 
-**UC008. Liberação do Pagamento (Reparatur)**
+**UC008. Avaliação de cadastro do profissional (Reparatur)**
+
+- **Descrição:** A empresa Reparatur realiza uma análise detalhada do cadastro do profissional para verificar sua elegibilidade e aptidão na prestação dos serviços oferecidos pelo negócio. Isso garante que apenas profissionais qualificados e confiáveis sejam autorizados a atender os clientes na plataforma.
+
+**UC009. Liberação do Pagamento (Reparatur)**
 
 - **Descrição:** Após a conclusão satisfatória do serviço, a plataforma Reparatur libera o pagamento retido, transferindo-o para o profissional ou processando-o de acordo com as preferências. Em caso de disputas, a plataforma retém temporariamente o pagamento até a resolução.
 
-**UC009. Suporte ao Cliente (Reparatur)**
+**UC010. Suporte ao Cliente (Reparatur)**
 
 - **Descrição:** Os clientes podem contatar o suporte ao cliente da plataforma para obter assistência em caso de problemas, disputas ou dúvidas relacionadas aos serviços ou à plataforma em si.
-
-**UC0010. Lembretes de Serviço (Reparatur)**
-
-- **Descrição:** A plataforma Reparatur oferece um recurso de programação de lembretes que automaticamente envia notificações para clientes e profissionais, assegurando que ambos estejam sempre cientes das datas e horários agendados para os serviços. Isso ajuda a evitar esquecimentos e a garantir que os compromissos sejam cumpridos de maneira pontual e eficaz.
