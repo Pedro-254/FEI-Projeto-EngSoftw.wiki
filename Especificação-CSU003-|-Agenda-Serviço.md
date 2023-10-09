@@ -37,7 +37,8 @@
 
 ### Fluxo de Exceção 1 - Horário Indisponível: 
 ```
-1. Se o horário selecionado não estiver disponível, o sistema exibe uma mensagem de erro informando ao usuário que o horário escolhido não está disponível e retorna ao passo 4.
+1. Sistema exibe uma mensagem de erro informando ao usuário que o horário escolhido não está disponível.
+2. Retorna ao passo 4.
 ```
 
 ### Fluxo de Exceção 2 - Editar Agendamento: 
@@ -54,5 +55,6 @@
 8. O sistema verifica a disponibilidade do novo horário (se a data e/ou horário foi editado).
 9. Se o novo horário estiver disponível, o sistema confirma as edições e atualiza o agendamento no banco de dados.
 10. O sistema exibe uma confirmação das edições ao usuário.
-11. Caso o novo horário não esteja disponível, o sistema exibe uma mensagem de erro informando ao usuário que o novo horário escolhido não está disponível e retorna ao passo 6.
+11. Caso o novo horário não esteja disponível, o sistema exibe uma mensagem de erro informando ao usuário que o novo horário escolhido não está disponível.
+12. Retorna ao passo 6.
 ```
