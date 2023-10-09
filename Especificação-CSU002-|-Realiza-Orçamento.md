@@ -30,20 +30,20 @@
 - **Dados Inválidos:**
 ```
     - No passo 4, se o sistema encontrar dados inválidos ou ausentes no formulário.
-        - 1. Sistema exibe mensagem de erro.
-        - 2. Retorna ao passo 3.
+        1. Sistema exibe mensagem de erro.
+        2. Retorna ao passo 3 do fluxo principal.
 ```
 
 - **Cancelar Orçamento:**
 ```
     - O ator pode optar por cancelar a criação do orçamento a qualquer momento.
-        - 1. Caso de uso é encerrado
+        1. Caso de uso é encerrado
 ```
 
 - **Editar Orçamento:**
 ```
     - Após a criação do orçamento, o ator pode optar por editar os detalhes do orçamento.
-        - 1. Retorna ao passo 3.
+        - 1. Retorna ao passo 3 do fluxo principal.
 ```
 
 ### Fluxo de Exceção 1: Dados Inválidos no Formulário
@@ -56,7 +56,8 @@
 ```
 1. A qualquer momento durante o processo de criação do orçamento, o ator pode decidir cancelar a operação.
 2. O sistema confirma a intenção do ator de cancelar o orçamento.
-3. O orçamento é descartado, e o caso de uso é encerrado.
+3. O orçamento é descartado.
+4. O caso de uso é encerrado.
 ```
 
 ### Fluxo de Exceção 3: Edição do Orçamento 
@@ -64,5 +65,5 @@
 1. Após a criação do orçamento, o ator pode optar por editar os detalhes do orçamento, como adicionar, remover ou editar produtos ou serviços.
 2. O sistema permite que o ator faça as edições necessárias.
 3. Após as edições, o ator confirma as alterações.
-4. O ator retorna ao passo 4 do fluxo principal.
+4. Retorna ao passo 4 do fluxo principal.
 ```
