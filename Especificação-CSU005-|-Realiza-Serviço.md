@@ -27,6 +27,7 @@
 - No passo 1, se o profissional de manutenção não estiver disponível na data e hora especificadas:
     1. O sistema notifica o cliente de que o profissional não está disponível na data desejada.
     2. O cliente pode optar por selecionar outra data e hora disponível ou cancelar a solicitação.
+    3. Caso de uso é encerrado.
 ```
 
 - **Cliente Insatisfeito:**
@@ -54,4 +55,5 @@
 2. O sistema oferece ao cliente a opção de reagendar o serviço com outro profissional disponível ou cancelar a solicitação.
 3. Se o cliente optar por reagendar, o sistema exibe uma lista de profissionais disponíveis em datas alternativas.
 4. O cliente seleciona um profissional disponível e confirma a nova reserva.
+5. Caso de uso é encerrado.
 ```
