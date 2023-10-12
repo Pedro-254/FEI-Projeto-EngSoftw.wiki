@@ -20,3 +20,6 @@
 * [🏷️ Especificação CSU001 | (Bruna)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU001-%7C-Solicita-Servi%C3%A7o)
 * [🏷️ Especificação CSU004 | (Bruna)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU004-%7C-Realiza-Pagamento)
 * [🏷️ Especificação CSU006 | (Bruna)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU006-%7C-Avalia-Servi%C3%A7o)
+* [🏷️ Especificação CSU007 | (Melissa)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU007-%7C-Avalia-cadastro-do-profissional)
+* [🏷️ Especificação CSU008 | (Melissa)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU008-%7C-Libera%C3%A7%C3%A3o-do-pagamento)
+* [🏷️ Especificação CSU009 | (Melissa)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU009-%7C-Suporte-ao-cliente)
