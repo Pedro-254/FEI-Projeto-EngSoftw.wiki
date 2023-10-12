@@ -15,7 +15,7 @@
 3. O prestador de serviços realiza o serviço na data agendada.
 4. Após a conclusão bem-sucedida do serviço, o prestador de serviços informa ao sistema.
 5. O sistema libera o pagamento retido para o prestador de serviços.
-7. O caso de uso é encerrado.
+6. O caso de uso é encerrado.
 ```
 
 ### **Fluxos Alternativos:**
