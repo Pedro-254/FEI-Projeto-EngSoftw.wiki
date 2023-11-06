@@ -1,3 +1,4 @@
+![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/Diagrama%20de%20Dom%C3%ADnio/Imagem%20Diag.%20Dom..png)
 
 # Dicionário de Dados
 
@@ -30,19 +31,7 @@ A Classe Reparatur é responsável por armazenar os ID's de Serviço e de Pagame
 | ID_Pagamento    | ID único atrelado à cada pagamento do sistema           |
 | Nota Fiscal     |  |
 
-### 1) Classe Dados Cliente 
-
-
-|    Atributos    |                        Descrição                        |
-|:---------------:|:-------------------------------------------------------:|
-| ID_Usuario      | ID único atrelado à cada usuário                        |
-| RG              |  |
-| CPF             |  |
-| Nome            |  |
-| Email           |  |
-| Telefone        |  |          
-
-
+       
 ### 1) Classe Cliente 
 
 
@@ -50,23 +39,13 @@ A Classe Reparatur é responsável por armazenar os ID's de Serviço e de Pagame
 |:---------------:|:-------------------------------------------------------:|
 | ID_Usuario      | ID único atrelado à cada usuário                        |
 | Nome            |  |
+| RG              |  |
+| CPF             |  |
+| Email           |  |
+| Telefone        |  |   
 | Numero do Cartão|  |
 | Validade        |  |
 | CVV             |  |
-
-
-### 1) Classe Dados Profissional
-
-
-|    Atributos    |                        Descrição                        |
-|:---------------:|:-------------------------------------------------------:|
-| ID_Usuario      | ID único atrelado à cada usuário                        |
-| CNPJ            |  |
-| Nome            |  |
-| Email           |  |
-| Telefone        |  |
-| Horários de disponibilidade |  |
-| Especialidades  |  |
 
 
 ### 1) Classe Profissional
@@ -74,11 +53,17 @@ A Classe Reparatur é responsável por armazenar os ID's de Serviço e de Pagame
 
 |    Atributos    |                        Descrição                        |
 |:---------------:|:-------------------------------------------------------:|
-| ID_Usuario      | ID único atrelado à cada usuário                        |
+| ID_Profissional      | ID único atrelado à cada profissional              |
 | Nome            |  |
+| CNPJ            |  |
+| Email           |  |
+| Telefone        |  |
 | Banco           |  |
 | Agencia         |  |
 | Conta           |  |
+| Horários de disponibilidade |  |
+| Especialidades  |  |
+| Avaliação       |  |
 
 
 ### 1) Classe Serviço
