@@ -32,7 +32,6 @@ A classe Pagamento é responsavel por armazenar informações dos pagamentos fei
 |:---------------:|:-------------------------------------------------------:|
 | ID_Serviço      | ID único atrelado à cada serviço realizado              |
 | ID_Pagamento    | ID único atrelado à cada pagamento do sistema           |
-| Nota Fiscal     | ??????????????????????????????????????????????????? |
 
        
 ### 4) Classe Cliente 
@@ -100,7 +99,7 @@ A classe Endereço é responsavel po armazenar as informações de localização
 |    Atributos    |                        Descrição                        |
 |:---------------:|:-------------------------------------------------------:|
 | ID_Usuario      | ID único atrelado à cada usuário                        |
-| Estado          | Estádo do Usuário |
+| Estado          | Estado do Usuário |
 | Cidade          | Cidade do Usuário |
 | Bairro          | Bairro do Usuário |
 | Rua             | Rua do Usuário |
