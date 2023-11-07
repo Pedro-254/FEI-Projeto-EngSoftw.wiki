@@ -77,10 +77,20 @@ A classe Serviço é responsavel por armazenar as informações dos Serviços qu
 
 |    Atributos    |                        Descrição                        |
 |:---------------:|:-------------------------------------------------------:|
-| ID_Serviço      | ID único atrelado à cada serviço realizado              |
 | Data            | Data do Serviço efetuado |
 | Status          | Status do serviço, que pode ser: Em orçamento, Cancelado, Agendado, Concluido.  |
-| Valor           | Valor do Serviço |
+| ID_Serviço      | ID único atrelado à cada serviço realizado              |
+| ID_Profissional | ID único atrelado ao Profissional que realizara o serviço              |
+| ID_Cliente      | ID único atrelado ao Cliente que solicitou o serviço              |
+
+### 6) Classe Orçamento
+
+A classe Orçamento é responsavel por armazenar as informações de orçamento realizadas pelo Profissional.
+
+|    Atributos    |                        Descrição                        |
+|:---------------:|:-------------------------------------------------------:|
+| Valor           | Valor do Serviço orçado pelo profissional              |
+| ID_Serviço      | ID único atrelado à cada serviço realizado              |
 
 
 ### 7) Classe Endereço
