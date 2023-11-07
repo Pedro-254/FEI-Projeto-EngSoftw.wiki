@@ -23,3 +23,4 @@
 * [🏷️ Especificação CSU007 | (Melissa)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU007-%7C-Avalia-cadastro-do-profissional)
 * [🏷️ Especificação CSU008 | (Melissa)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU008-%7C-Libera%C3%A7%C3%A3o-do-pagamento)
 * [🏷️ Especificação CSU009 | (Melissa)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU009-%7C-Suporte-ao-cliente)
+* [👷‍♂️ Diagrama de Domínio](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Diagrama-de-Dom%C3%ADnio---Dicion%C3%A1rio)
