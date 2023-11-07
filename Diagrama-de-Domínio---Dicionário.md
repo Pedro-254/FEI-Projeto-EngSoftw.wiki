@@ -83,7 +83,7 @@ A classe Serviço é responsavel por armazenar as informações dos Serviços qu
 | ID_Profissional | ID único atrelado ao Profissional que realizara o serviço              |
 | ID_Cliente      | ID único atrelado ao Cliente que solicitou o serviço              |
 
-### 6) Classe Orçamento
+### 7) Classe Orçamento
 
 A classe Orçamento é responsavel por armazenar as informações de orçamento realizadas pelo Profissional.
 
@@ -93,7 +93,7 @@ A classe Orçamento é responsavel por armazenar as informações de orçamento 
 | ID_Serviço      | ID único atrelado à cada serviço realizado              |
 
 
-### 7) Classe Endereço
+### 8) Classe Endereço
 
 A classe Endereço é responsavel po armazenar as informações de localização dos Clientes.
 
