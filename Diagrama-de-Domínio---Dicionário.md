@@ -1,4 +1,4 @@
-![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/Diagrama%20de%20Dom%C3%ADnio/Modelo%20de%20Dominio.drawio.png)
+![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/Diagrama%20de%20Dom%C3%ADnio/Modelo%20de%20Dom%C3%ADnio.png)
 
 # Dicionário de Dados
 
