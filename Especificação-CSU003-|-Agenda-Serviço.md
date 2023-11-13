@@ -10,16 +10,16 @@
 
 ### Fluxo Principal: 
 ```
-1. O cliente seleciona a opção de agendar serviço.
+1. O cliente seleciona a opção de serviço.
 2. O sistema exibe uma lista de serviços disponíveis.
 3. O cliente seleciona o serviço desejado.
-4. O sistema exibe a disponibilidade de horários para o serviço escolhido.
-5. O cliente seleciona um horário disponível.
-6. O sistema solicita a confirmação do agendamento.
-7. O cliente confirma o agendamento.
-8. O sistema registra o agendamento.
-9. O sistema envia uma notificação de confirmação para o cliente.
-10. O funcionário recebe uma notificação do novo agendamento.
+4. O cliente seleciona a opção de agendar serviço.
+5. O sistema exibe a disponibilidade de horários para o serviço escolhido.
+6. O cliente seleciona um ou mais horários disponíveis.
+7. O sistema solicita a confirmação do agendamento.
+8. O cliente confirma o agendamento.
+9. O sistema registra o agendamento.
+10. O sistema envia uma notificação de confirmação para o cliente.
 11. O caso de uso é encerrado.
 ```
 
@@ -30,7 +30,7 @@
 - No passo 4, se não houver horários disponíveis para o serviço escolhido.
     1.  O cliente pode optar por cancelar o processo de agendamento.
     2.  Caso de uso é encerrado
-- No passo 6, se o cliente não confirmar o agendamento,
+- No passo 7, se o cliente não confirmar o agendamento,
     1. O processo é cancelado.
     2. Caso de uso é encerrado
 ```
@@ -56,5 +56,5 @@
 9. Se o novo horário estiver disponível, o sistema confirma as edições e atualiza o agendamento no banco de dados.
 10. O sistema exibe uma confirmação das edições ao usuário.
 11. Caso o novo horário não esteja disponível, o sistema exibe uma mensagem de erro informando ao usuário que o novo horário escolhido não está disponível.
-12. Retorna ao passo 6.
+12. Retorna ao passo 7.
 ```
