@@ -13,14 +13,15 @@
 1. O cliente seleciona a opção de orçamentos.
 2. O sistema exibe uma lista de orçamentos disponíveis.
 3. O cliente seleciona o serviço desejado.
-4. O cliente seleciona a opção de agendar serviço.
-5. O sistema exibe a disponibilidade de horários para o serviço escolhido.
-6. O cliente seleciona um ou mais horários disponíveis.
-7. O sistema solicita a confirmação do agendamento.
-8. O cliente confirma o agendamento.
-9. O sistema registra o agendamento.
-10. O sistema envia uma notificação de confirmação para o cliente.
-11. O caso de uso é encerrado.
+4. O sistema exibe os detalhes do orçamento.
+5. O cliente seleciona a opção de agendar serviço.
+6. O sistema exibe a disponibilidade de horários para o serviço escolhido.
+7. O cliente seleciona um ou mais horários disponíveis.
+8. O sistema solicita a confirmação do agendamento.
+9. O cliente confirma o agendamento.
+10. O sistema registra o agendamento.
+11. O sistema envia uma notificação de confirmação para o cliente.
+12. O caso de uso é encerrado.
 ```
 
 ### **Fluxos Alternativos:**
