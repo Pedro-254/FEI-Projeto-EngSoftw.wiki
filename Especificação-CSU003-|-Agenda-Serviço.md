@@ -10,8 +10,8 @@
 
 ### Fluxo Principal: 
 ```
-1. O cliente seleciona a opção de serviço.
-2. O sistema exibe uma lista de serviços disponíveis.
+1. O cliente seleciona a opção de orçamentos.
+2. O sistema exibe uma lista de orçamentos disponíveis.
 3. O cliente seleciona o serviço desejado.
 4. O cliente seleciona a opção de agendar serviço.
 5. O sistema exibe a disponibilidade de horários para o serviço escolhido.
