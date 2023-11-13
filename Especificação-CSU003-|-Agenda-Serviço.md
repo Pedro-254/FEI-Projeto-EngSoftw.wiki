@@ -19,11 +19,10 @@
 7. O cliente seleciona um ou mais dias disponíveis.
 8. O sistema exibe a disponibilidade de horários para o serviço escolhido.
 9. O cliente seleciona um ou mais horários disponíveis.
-10. O sistema solicita a confirmação do agendamento.
-11. O cliente confirma o agendamento.
-12. O sistema registra o agendamento.
-13. O sistema envia uma notificação de confirmação para o cliente.
-14. O caso de uso é encerrado.
+10. O cliente confirma o agendamento.
+11. O sistema registra o agendamento.
+12. O sistema envia uma notificação de confirmação para o cliente.
+13. O caso de uso é encerrado.
 ```
 
 ### **Fluxos Alternativos:**
