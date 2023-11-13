@@ -21,7 +21,7 @@
 9. O cliente seleciona um ou mais horários disponíveis.
 10. O cliente confirma o agendamento.
 11. O sistema registra o agendamento.
-12. O sistema envia uma notificação de confirmação para o cliente.
+12. O sistema exibe uma tela de confirmação de agendamento.
 13. O caso de uso é encerrado.
 ```
 
