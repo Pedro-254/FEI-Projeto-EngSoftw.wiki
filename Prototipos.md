@@ -34,7 +34,7 @@ agenda do profissional
 # Orçamento
 profissional analisa e devolve o orçamento                                                                     
 
-![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Telas%20de%20Or%C3%A7amento.png)
+![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Novas%20Telas%20de%20Or%C3%A7amentos.png)
 
 # Aceite de orçamento pelo cliente e pagamento
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Telas%20de%20Aceitar%20Or%C3%A7amento.png)
