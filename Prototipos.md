@@ -20,7 +20,7 @@ Menu e avaliação do ultimo serviço
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Tela%20de%20Avali%C3%A7%C3%A3o.png)
 
 # Agendamento
-![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Telas%20de%20Agendamento.png)
+![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Novo%20Agendamento.png)
 
 # Histórico
 historico de serviçoes contratados pelo usuario                                                                      
