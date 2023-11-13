@@ -14,15 +14,11 @@
 2. O sistema exibe um formulário de criação de orçamento, no qual o ator pode preencher os seguintes campos:
     - Valor do orçamento
     - Data do serviço
-    - Lista de produtos ou serviços a serem incluídos no orçamento (com quantidade, descrição e preço unitário)
     - Observações (opcional)
 3. O ator preenche as informações necessárias e confirma a criação do orçamento.
 4. O sistema valida os dados inseridos pelo ator.
 5. Se os dados estiverem corretos, o sistema registra o novo orçamento no sistema, atribui um número único de identificação e envia uma confirmação ao ator.
-6. O ator pode revisar o orçamento criado e optar por:
-    - Imprimir o orçamento.
-    - Realizar alterações no orçamento (editar produtos, adicionar observações, etc.).
-7. O caso de uso é encerrado.
+6. O caso de uso é encerrado.
 ```
 
 ### **Fluxos Alternativos:**
