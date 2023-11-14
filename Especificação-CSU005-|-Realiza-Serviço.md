@@ -14,7 +14,7 @@
 2. O profissional de manutenção chega à residência do cliente no horário agendado.
 3. O profissional realiza os serviços de manutenção conforme as instruções do cliente.
 4. Após a conclusão dos serviços, o profissional informa o cliente e solicita a aprovação do trabalho.
-5. O cliente inspeciona o trabalho realizado e aprova se estiver satisfeito.
+5. O cliente inspeciona o trabalho realizado e avalia conforme sua satisfação.
 6. O sistema libera o pagamento pelo serviço efetuado anteriormente pelo cliente.
 7. O registro do serviço é atualizado no sistema, incluindo os detalhes do trabalho realizado, o valor pago e a data da transação.
 8. O caso de uso é encerrado.
