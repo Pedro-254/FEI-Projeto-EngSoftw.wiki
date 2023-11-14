@@ -16,7 +16,7 @@
 4. Após a conclusão dos serviços, o profissional informa o cliente e solicita a aprovação do trabalho.
 5. O cliente inspeciona o trabalho realizado e avalia conforme sua satisfação.
 6. O sistema libera o pagamento pelo serviço efetuado anteriormente pelo cliente.
-7. O registro do serviço é atualizado no sistema, incluindo os detalhes do trabalho realizado, o valor pago e a data da transação.
+7. O registro do serviço é atualizado no sistema, incluindo as observações do trabalho realizado e a data de conclusão.
 8. O caso de uso é encerrado.
 ```
 
