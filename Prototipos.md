@@ -39,8 +39,8 @@ profissional analisa e devolve o orçamento
 # Aceite de orçamento pelo cliente e pagamento
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Telas%20de%20Aceitar%20Or%C3%A7amento.png)
 
-# Chat
-![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Telas%20de%20chat.png)
+# Chat e Notificação
+![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Novas%20Telas%20Chat%20e%20Notifica%C3%A7%C3%A3o.png)
 
 # Confugurações
 confugurações para cliente e profissional respectivamente                                                                     
