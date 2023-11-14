@@ -16,8 +16,7 @@
 4. Após a conclusão dos serviços, o profissional informa o cliente e solicita a aprovação do trabalho.
 5. O cliente inspeciona o trabalho realizado e avalia conforme sua satisfação.
 6. O sistema libera o pagamento pelo serviço efetuado anteriormente pelo cliente.
-7. O registro do serviço é atualizado no sistema, incluindo as observações do trabalho realizado e a data de conclusão.
-8. O caso de uso é encerrado.
+7. O caso de uso é encerrado.
 ```
 
 ### **Fluxos Alternativos:**
@@ -35,8 +34,7 @@
 - No passo 5, se o cliente não estiver satisfeito com o trabalho realizado:
     1. O cliente informa ao profissional sobre as questões ou problemas encontrados.
     2. O profissional faz as correções necessárias ou ajustes no serviço.
-    3. O cliente inspeciona o trabalho e aprova se estiver satisfeito com as correções.
-    4. Retorna ao passo 6 do fluxo principal.
+    3. Retorna ao passo 5 do fluxo principal.
 
 - No passo 5, se o cliente não estiver satisfeito com o trabalho realizado e não deseja correções:
     1. O cliente informa ao sistema sobre as questões ou problemas encontrados.
