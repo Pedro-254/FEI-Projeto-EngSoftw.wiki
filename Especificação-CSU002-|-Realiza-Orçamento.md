@@ -17,7 +17,7 @@
     - Observações (opcional)
 3. O ator preenche as informações necessárias e confirma a criação do orçamento.
 4. O sistema valida os dados inseridos pelo ator.
-5. Se os dados estiverem corretos, o sistema registra o novo orçamento no sistema, atribui um número único de identificação e envia uma confirmação ao ator.
+5. O sistema registra o novo orçamento no sistema, atribui um número único de identificação e envia uma confirmação ao ator.
 6. O caso de uso é encerrado.
 ```
 
