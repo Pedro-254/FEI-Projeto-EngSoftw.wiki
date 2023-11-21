@@ -14,7 +14,7 @@
 2. O profissional de manutenção chega à residência do cliente no horário agendado.
 3. O profissional realiza os serviços de manutenção conforme as instruções do cliente.
 4. Após a conclusão dos serviços, o profissional informa o cliente e solicita a aprovação do trabalho.
-7. O caso de uso é encerrado.
+5. O caso de uso é encerrado.
 ```
 
 ### **Fluxos Alternativos:**
