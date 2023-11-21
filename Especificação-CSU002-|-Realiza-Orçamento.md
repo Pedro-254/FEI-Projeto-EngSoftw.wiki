@@ -1,6 +1,6 @@
 | | CSU002 - Realiza Orçamento| 
 |:-------------------:|:-----------------------:|
-| Autores|   Cliente/Profissional  |
+| Autores|   Profissional  |
 | Sumario  |   Realiza o orçamento do Serviço que foi proposto pelo Cliente.  |
 | Pré-Condições  |   Antes de criar um orçamento, a Reparatur deve exibir a página de serviço, evidenciando o serviço que será efetuado e requisitando o valor e o tempo necessários para a realização do serviço.  |
 | Pós-Condições  |   O sistema da reparatur armazena os detalhes no banco de dados e notifica o cliente do orçamento, mantendo um registro para consulta futura.  |
