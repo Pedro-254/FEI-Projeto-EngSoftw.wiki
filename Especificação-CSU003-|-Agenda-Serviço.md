@@ -1,6 +1,6 @@
 | | CSU003 - Agenda Serviço| 
 |:-------------------:|:-----------------------:|
-| Atores|   Cliente/Profissional |
+| Atores|   Cliente |
 | Sumario  |   Realiza o agendamento do Serviço que foi proposto pelo Cliente. |
 | Pré-Condições  | O cliente possui um método de pagamento válido no sistema. |
 | Pós-Condições  |  O serviço é agendado com sucesso e armazenado no sistema. O cliente recebe uma confirmação do agendamento. O funcionário recebe a notificação do agendamento.  |
