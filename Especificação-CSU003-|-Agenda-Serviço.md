@@ -12,9 +12,9 @@
 ```
 1. O cliente seleciona a opção de orçamentos.
 2. O sistema exibe uma lista de orçamentos disponíveis.
-3. O cliente seleciona o serviço desejado.
+3. O cliente seleciona o orçamento desejado.
 4. O sistema exibe os detalhes do orçamento.
-5. O cliente seleciona a opção de agendar serviço.
+5. O cliente seleciona a opção de definir data.
 6. O sistema exibe a disponibilidade de dias para o serviço escolhido.
 7. O cliente seleciona um ou mais dias disponíveis.
 8. O sistema exibe a disponibilidade de horários para o serviço escolhido.
