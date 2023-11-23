@@ -90,6 +90,7 @@ A classe Orçamento é responsavel por armazenar as informações de orçamento 
 |:---------------:|:-------------------------------------------------------:|
 | Valor           | Valor do Serviço orçado pelo profissional              |
 | ID_Serviço      | ID único atrelado à cada serviço realizado              |
+| Observações | Observações do Serviço orçado pelo profissional              |
 
 
 ### 8) Classe Endereço
