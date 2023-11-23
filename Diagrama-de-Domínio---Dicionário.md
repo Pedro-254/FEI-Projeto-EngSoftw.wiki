@@ -65,7 +65,7 @@ A classe Profissional é responsavel por armazenar as informações pessoais dos
 | Banco           | Banco do Profissional |
 | Agencia         | Número da Agência do Profissional |
 | Conta           | Número da Conta do Profissional |
-| Horários de disponibilidade | Horários de disponibilidade para realização de serviços do Profissional |
+| Disponibilidade | Horários e Dias de disponibilidade para realização de serviços do Profissional |
 | Especialidades  | Especialidades de serviços que o Profissional atende |
 | Avaliação       | Avaliações feitas pelos Clientes dos serviços prestados pelo profissional |
 
