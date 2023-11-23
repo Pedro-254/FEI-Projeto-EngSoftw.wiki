@@ -26,3 +26,5 @@
 * [👷‍♂️ Diagrama de Domínio](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Diagrama-de-Dom%C3%ADnio---Dicion%C3%A1rio)
 * [✏️ Modelos de Projeto (Pedro) - (CSU 2,3,5)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Modelo-de-Projeto-com-a-sequ%C3%AAncia-dos-Casos-de-Uso)
 * [✏️ Modelos de Projeto (Melissa) - (CSU 7,8,9)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Modelos-de-Projeto-(Melissa)-‐-(CSU-7,8,9))
+* [✏️ Modelos de Projeto (Bruna) - (CSU 1,4,6)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Modelos-de-Projeto-%E2%80%90-CSU-1,4,6)
+
