@@ -17,7 +17,7 @@
 5. O cliente envia uma solicitação com a descrição detalhada do serviço/problema
 6. O sistema registra a solicitação de serviço no banco de dados, gerando um número de solicitação único
 7. O sistema fornece uma confirmação ao cliente, informando que a solicitação foi registrada com sucesso.
-9. O caso de uso é concluído.
+8. O caso de uso é concluído.
 ```
 
 ### **Fluxos Alternativos:**
