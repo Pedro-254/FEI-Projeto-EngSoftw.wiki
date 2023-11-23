@@ -1,4 +1,4 @@
-| | CSU002 - Realiza Orçamento| 
+| | CSU004 - Realiza Pagamento| 
 |:-------------------:|:-----------------------:|
 | Autores|   Cliente/Reparatur  |
 | Sumario  |   Realiza pagamento do serviço prestado.  |
