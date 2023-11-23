@@ -10,11 +10,11 @@
 
 ### Fluxo Principal: 
 ```
-1. Após definido o orçamento, o cliente realiza o pagamento, e o valor é retido pela empresa intermediária.
-2. O sistema confirma o agendamento e envia uma notificação ao cliente e ao prestador de serviços.
-3. O prestador de serviços realiza o serviço na data agendada.
-4. Após a conclusão bem-sucedida do serviço, o prestador de serviços informa ao sistema.
-5. O sistema libera o pagamento retido para o prestador de serviços.
+1. O cliente aceita o orçamento.
+2. O sistema exibe um formulário com as informações de pagamento 
+3. O cliente preenche as informações e realiza o pagamento
+4. O sistema confere, valida e registra as informações do pagamento.
+5. O sistema confirma o pagamento
 6. O caso de uso é encerrado.
 ```
 
