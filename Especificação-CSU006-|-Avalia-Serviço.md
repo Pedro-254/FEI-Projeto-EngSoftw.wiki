@@ -1,4 +1,4 @@
-| | CSU002 - Realiza Orçamento| 
+| | CSU006 - Avalia Serviço| 
 |:-------------------:|:-----------------------:|
 | Autores|   Cliente  |
 | Sumario  |   O cliente avalia o serviço prestado.  |
