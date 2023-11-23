@@ -3,7 +3,7 @@
 | Autores|   Cliente  |
 | Sumario  |   Solicita serviço com as devidas especificações do problema.  |
 | Pré-Condições  |   Os profissionais devem estar previamente cadastrados no sistemas e o cliente deve estar autenticado. O cliente deve fornecer  uma solicitação com a descrição detalhada do serviço.  |
-| Pós-Condições  |   o sistema da Reparatur deve armazenar as informações da solicitação, notificar o cliente e o prestador de serviço. O cliente recebe o valor orçado pelo profissional solicitado.  |
+| Pós-Condições  |   o sistema da Reparatur deve armazenar as informações da solicitação, notificar o cliente e o prestador de serviço.  |
 | Ponto de Inclusão  |   Nenhum  |
 | Ponto de Extensão  |   Nenhum  |
 
@@ -11,12 +11,13 @@
 ### Fluxo Principal: 
 ```
 1. O sistema apresenta ao cliente uma lista de serviços disponíveis
-2. O cliente seleciona o profissional que corresponde às suas necessidades
-3. O cliente envia uma solicitação com a descrição detalhada do serviço/problema
-4. O cliente recebe a devolutiva com o orçamento do profissional 
-5. O sistema registra a solicitação de serviço no banco de dados, gerando um número de solicitação único
-6. O sistema fornece uma confirmação ao cliente, informando que a solicitação foi registrada com sucesso.
-7. O caso de uso é concluído.
+2. O sistema exibe o profissional selecionado pelo cliente
+3. O cliente opta por realizar a solicitação de orçamento com o profissional selecionado
+4. O sistema exibe o formulário de solicitação a ser preenchido pelo cliente com a descrição do serviço/problema
+5. O cliente envia uma solicitação com a descrição detalhada do serviço/problema
+6. O sistema registra a solicitação de serviço no banco de dados, gerando um número de solicitação único
+7. O sistema fornece uma confirmação ao cliente, informando que a solicitação foi registrada com sucesso.
+9. O caso de uso é concluído.
 ```
 
 ### **Fluxos Alternativos:**
