@@ -11,7 +11,7 @@
 ### Fluxo Principal: 
 ```
 1. O cliente aceita o orçamento.
-2. O sistema exibe um formulário com as informações do meio pagamento 
+2. O sistema exibe um formulário com as informações do meio de pagamento 
 3. O cliente preenche as informações e realiza o pagamento
 4. O sistema confere, valida e registra as informações do pagamento.
 5. O sistema confirma o pagamento
