@@ -10,15 +10,16 @@
 
 ### Fluxo Principal: 
 ```
-1. O sistema apresenta ao cliente uma lista de serviços disponíveis
-2. O cliente seleciona um profissional 
-3. O sistema exibe o profissional selecionado pelo cliente
-4. O cliente realiza a solicitação de orçamento com o profissional selecionado
-5. O sistema exibe o formulário de solicitação a ser preenchido pelo cliente com a descrição do serviço/problema
-6. O cliente envia uma solicitação com a descrição detalhada do serviço/problema
-7. O sistema registra a solicitação de serviço, gerando um número de solicitação único
-8. O sistema fornece uma confirmação ao cliente, informando que a solicitação foi registrada com sucesso.
-9. O caso de uso é concluído.
+1. O cliente seleciona a aba de profissionais no menu
+2. O sistema apresenta ao cliente uma lista de profissionais disponíveis
+3. O cliente seleciona um profissional
+4. O sistema exibe o profissional selecionado pelo cliente
+5. O cliente contrata o profissional selecionado
+6. O sistema exibe o formulário de solicitação de orçamento a ser preenchido pelo cliente com a descrição do serviço/problema
+7. O cliente fornece mídias e uma descrição detalhada do serviço/problema
+8. O sistema registra a solicitação de serviço, gerando um número de solicitação único
+9. O sistema fornece uma confirmação ao cliente, informando que a solicitação foi registrada com sucesso.
+10. O caso de uso é encerrado.
 ```
 
 ### **Fluxos Alternativos:**
