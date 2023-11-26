@@ -10,7 +10,7 @@
 
 ### Fluxo Principal: 
 ```
-1. O cliente seleciona a aba de profissionais no menu
+1. O cliente seleciona a lista de profissionais no menu
 2. O sistema apresenta ao cliente uma lista de profissionais disponíveis
 3. O cliente seleciona um profissional
 4. O sistema exibe o profissional selecionado pelo cliente
