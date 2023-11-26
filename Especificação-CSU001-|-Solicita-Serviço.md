@@ -15,7 +15,7 @@
 3. O cliente seleciona um profissional
 4. O sistema exibe o profissional selecionado pelo cliente
 5. O cliente contrata o profissional selecionado
-6. O sistema exibe o formulário de solicitação de orçamento a ser preenchido pelo cliente com a descrição do serviço/problema
+6. O sistema solicita as especificações do serviço para orçamento
 7. O cliente fornece mídias e uma descrição detalhada do serviço/problema
 8. O sistema registra a solicitação de serviço, gerando um número de solicitação único
 9. O sistema fornece uma confirmação ao cliente, informando que a solicitação foi registrada com sucesso.
