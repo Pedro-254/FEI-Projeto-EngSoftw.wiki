@@ -19,7 +19,7 @@
 6. O profissional refaz ou termina o serviço de acordo com a reclamação do cliente
 7. A Reparatur questiona ao cliente se o problema foi resolvido
 8. O cliente concorda que o problema foi resolvido
-9. O profissional recebe o pagamento.
+9. A Reparatur libera o pagamento para o profissional.
 ```
 
 ### **Fluxos Alternativos:**
