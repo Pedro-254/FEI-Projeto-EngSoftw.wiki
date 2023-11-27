@@ -1,6 +1,6 @@
 || CSU008 - Confirmação de serviço| 
 |:-------------------:|:-----------------------:|
-| Atores|   Cliente  |
+| Atores|   Profissional  |
 | Sumario  |   Confirma a realização do serviço feito pelo profissional.  |
 | Pré-Condições  |   O cliente deve ter um serviço agendado  |
 | Pós-Condições  |   O profissional recebe o valor combinado no orçamento.  |
