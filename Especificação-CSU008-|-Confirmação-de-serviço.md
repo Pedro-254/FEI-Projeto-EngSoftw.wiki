@@ -1,6 +1,6 @@
 || CSU008 - Confirmação de serviço| 
 |:-------------------:|:-----------------------:|
-| Atores|   Cliente/Profissional  |
+| Atores|   Cliente  |
 | Sumario  |   Confirma a realização do serviço feito pelo profissional.  |
 | Pré-Condições  |   O cliente deve ter um serviço agendado  |
 | Pós-Condições  |   O profissional recebe o valor combinado no orçamento.  |
@@ -10,7 +10,7 @@
 
 ### Fluxo Principal: 
 ```
-1. O profissional confirma à Reparatur que finalizou o trabalho
+1. A Reparatur solicita que o profissional confirme que finalizou o trabalho.
 2. O cliente recebe o pedido de confirmação do trabalho da Reparatur.
 3. O cliente confirma que o serviço foi finalizado sem problemas
 4. A Reparatur recebe a confirmação dupla
