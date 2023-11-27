@@ -1,7 +1,7 @@
 
 || CSU009 - Suporte ao Cliente | 
 |:-------------------:|:-----------------------:|
-| Autores|   Profissional/Reparatur/Cliente  |
+| Atores|   Profissional/Cliente  |
 | Sumário | Atendimento via suporte aos clientes em caso de problemas com os serviços ou com os profissionais  |
 | Pré-Condições | O cliente deve entrar em contato via chat ou abrir um ticket para que a Reparatur resolva um problema.  |
 | Pós-Condições | O cliente tem seu problema resolvido  |
