@@ -1,10 +1,10 @@
 # Tela inicial
-realiza login e cadastro                                                                                             
+Realiza login e cadastro                                                                                             
 
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/inicial.jpg)
 
 # Tela de cadastro
-realiza o cadastro do profissional ou usuário                                                                     
+Realiza o cadastro do profissional ou usuário                                                                     
 
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/cadastros.jpg)
 
@@ -23,16 +23,16 @@ Menu e avaliação do ultimo serviço
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Novo%20Agendamento.png)
 
 # Histórico
-historico de serviçoes contratados pelo usuario                                                                      
+Histórico de serviços contratados pelo usuário                                                                      
 
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Tela%20de%20Hist%C3%B3rico.png)
 
 # Tela de serviços aceitos pelo profissional
-agenda do profissional
+Agenda do profissional
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Telas%20de%20Servi%C3%A7os.png)
 
 # Orçamento
-profissional analisa e devolve o orçamento                                                                     
+Profissional analisa e devolve o orçamento                                                                     
 
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Novas%20Telas%20de%20Or%C3%A7amentos.png)
 
@@ -42,8 +42,8 @@ profissional analisa e devolve o orçamento
 # Chat e Notificação
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Novas%20Telas%20Chat%20e%20Notifica%C3%A7%C3%A3o.png)
 
-# Confugurações
-confugurações para cliente e profissional respectivamente                                                                     
+# Configurações
+Configurações para cliente e profissional respectivamente                                                              
 
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/config_cliente.png)
 
