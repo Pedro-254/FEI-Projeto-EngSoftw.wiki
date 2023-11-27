@@ -4,9 +4,9 @@ Realiza login e cadastro
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/inicial.jpg)
 
 # Tela de cadastro
-Realiza o cadastro do profissional ou usuário                                                                     
+Realiza o cadastro do profissional e usuário, valida veracidade dos dados do profissional                                                                 
 
-![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/cadastros.jpg)
+![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Cadastro%20Profissional%20att.png)
 
 # Home/Menu
 Menu e avaliação do ultimo serviço                                                                     
