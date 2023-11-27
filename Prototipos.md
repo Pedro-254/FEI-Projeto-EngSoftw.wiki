@@ -31,6 +31,11 @@ Histórico de serviços contratados pelo usuário
 Agenda do profissional
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Telas%20de%20Servi%C3%A7os.png)
 
+
+# Finalização do serviço
+Opção para finalizar o serviço pelo profissional e confirmação da finalização vista pelo cliente, respectivamente
+![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/finaliza%C3%A7%C3%A3o%20de%20servi%C3%A7o%20e%20libera%C3%A7%C3%A3o%20do%20pagamento.png)
+
 # Orçamento
 Profissional analisa e devolve o orçamento                                                                     
 
@@ -39,8 +44,9 @@ Profissional analisa e devolve o orçamento
 # Aceite de orçamento pelo cliente e pagamento
 ![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Telas%20de%20Aceitar%20Or%C3%A7amento.png)
 
-# Chat e Notificação
-![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/Novas%20Telas%20Chat%20e%20Notifica%C3%A7%C3%A3o.png)
+# Chats, Suporte e Notificação
+Opção de iniciar um chat com o suporte no final da página de chats e confirmação de serviço pós suporte automatizado no chat (botões de sim/não)
+![](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/blob/main/Imagens/EngSoftV2/chats%2C%20suporte%20e%20notif.png)
 
 # Configurações
 Configurações para cliente e profissional respectivamente                                                              
