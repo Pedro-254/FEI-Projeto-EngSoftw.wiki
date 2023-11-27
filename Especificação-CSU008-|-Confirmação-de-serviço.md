@@ -10,9 +10,9 @@
 
 ### Fluxo Principal: 
 ```
-1. A Reparatur solicita que o profissional confirme que finalizou o trabalho.
-2. O cliente recebe o pedido de confirmação do trabalho da Reparatur.
-3. O cliente confirma que o serviço foi finalizado sem problemas
+1. O profissional confirma à Reparatur que finalizou o trabalho.
+2. A Reparatur solicita ao cliente que confirme que o serviço foi finalizado
+3. A Reparatur recebe a confirmação do cliente
 4. A Reparatur recebe a confirmação dupla
 5. A Reparatur libera o pagamento para o profissional.
 ```
@@ -21,8 +21,6 @@
 
 - **Serviço não realizado corretamente**
 ``` 
-— No passo 2, o cliente discorda que o profissional finalizou o serviço.
+— No passo 2, a Reparatur recebe uma negação.
         1. Inicia o caso de uso CSU009 (Suporte).
 ```
-
-
