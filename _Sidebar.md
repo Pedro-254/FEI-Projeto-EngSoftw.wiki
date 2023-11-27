@@ -22,7 +22,7 @@
 * [🏷️ Especificação CSU006 | (Bruna)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU006-%7C-Avalia-Servi%C3%A7o)
 * [🏷️ Especificação CSU007 | (Melissa)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU007-%7C-Cadastra-servi%C3%A7o-e-experi%C3%AAncia)
 * [🏷️ Especificação CSU008 | (Melissa)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU008-%7C-Confirma%C3%A7%C3%A3o-de-servi%C3%A7o)
-* [🏷️ Especificação CSU009 | (Melissa)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU009-%7C-Suporte-ao-cliente)
+* [🏷️ Especificação CSU009 | (Melissa)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Especifica%C3%A7%C3%A3o-CSU009-%7C-Solicita-suporte)
 * [👷‍♂️ Diagrama de Domínio](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Diagrama-de-Dom%C3%ADnio---Dicion%C3%A1rio)
 * [✏️ Modelos de Projeto (Pedro) - (CSU 2,3,5)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Modelos-de-Projeto-%E2%80%90-CSU-2,3,5)
 * [✏️ Modelos de Projeto (Melissa) - (CSU 7,8,9)](https://github.com/Pedro-254/FEI-Projeto-EngSoftw/wiki/Modelos-de-Projeto-(Melissa)-‐-(CSU-7,8,9))
