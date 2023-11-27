@@ -2,7 +2,7 @@
 |:-------------------:|:-----------------------:|
 | Atores|   Profissional  |
 | Sumario  |   Confirma a realização do serviço feito pelo profissional.  |
-| Pré-Condições  |   O cliente deve ter um serviço agendado  |
+| Pré-Condições  |   O profissional deve ter um serviço agendado  |
 | Pós-Condições  |   O profissional recebe o valor combinado no orçamento.  |
 | Ponto de Inclusão  |   Não há ponto de inclusão.  |
 | Ponto de Extensão  |   Não há ponto de inclusão.  |
